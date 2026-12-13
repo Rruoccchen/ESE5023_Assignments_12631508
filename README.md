@@ -12,3 +12,10 @@ HW3 from Lijianghai （51/50）
 
 3.你的探索分析完成的非常好，绘图十分美观，尤其是箱线图（+1）
 
+
+Comments on HW5 from Yali （52/50）
+
+Your solving thoughts are described in detail in pdf.file. Good job! (+1)
+1.2  You consider the impact of time step，Good job! (+1p)
+1.3 Yes, different emission versions have small variations.
+Bonus. Very good.
